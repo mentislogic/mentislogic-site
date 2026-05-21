@@ -18,7 +18,7 @@ export function Footer() {
             <Link href="/" aria-label="Mentis Logic home" className="inline-block">
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
-                src="/assets/mentislogic-horizontal.svg"
+                src="/assets/mentislogic-horizontal-white.svg"
                 alt="Mentis Logic"
                 style={{
                   height: "48px",

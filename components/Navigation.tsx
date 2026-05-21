@@ -45,7 +45,7 @@ export function Navigation() {
         <Link href="/" aria-label="Mentis Logic home" className="flex items-center">
           {/* eslint-disable-next-line @next/next/no-img-element */}
           <img
-            src="/assets/mentislogic-horizontal.svg"
+            src="/assets/mentislogic-horizontal-white.svg"
             alt="Mentis Logic"
             style={{ height: '60px', width: 'auto', minWidth: '240px', filter: 'brightness(0) invert(1)' }}
           />
