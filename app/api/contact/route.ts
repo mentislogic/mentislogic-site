@@ -214,6 +214,40 @@ export async function POST(request: Request) {
       );
     }
 
+    const zapierWebhookUrl = process.env.ZAPIER_WEBHOOK_URL;
+    if (zapierWebhookUrl) {
+      try {
+        const zapResponse = await fetch(zapierWebhookUrl, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify({
+            firstName,
+            lastName,
+            email,
+            phone: data.phone ?? "",
+            company,
+            jobTitle: data.jobTitle ?? "",
+            challenge: data.challenge ?? "",
+            businessType: data.businessType ?? "",
+            hearAboutUs: data.hearAboutUs ?? "",
+            hearAboutUsOther: data.hearAboutUsOther ?? "",
+            source: "Website Contact Form",
+            stage: "New Inquiry",
+            submittedAt: new Date().toISOString(),
+          }),
+        });
+
+        if (!zapResponse.ok) {
+          console.error(
+            "[contact] zapier webhook returned non-OK status:",
+            zapResponse.status,
+          );
+        }
+      } catch (zapErr) {
+        console.error("[contact] zapier webhook error:", zapErr);
+      }
+    }
+
     return NextResponse.json({ success: true }, { status: 200 });
   } catch (err) {
     console.error("[contact] unexpected error while sending email:", err);
