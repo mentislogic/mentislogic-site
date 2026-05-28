@@ -13,12 +13,36 @@ type FormValues = {
   phone: string;
   company: string;
   jobTitle: string;
+  businessType: string;
   challenge: string;
-  consentMarketing: boolean;
-  consentSmsTransactional: boolean;
-  consentSmsPromotional: boolean;
-  acceptTerms: boolean;
+  hearAboutUs: string;
+  hearAboutUsOther: string;
+  consentEmail: boolean;
+  consentSMS: boolean;
+  consentPromo: boolean;
+  consentTerms: boolean;
 };
+
+const businessTypeOptions = [
+  "Law Firm",
+  "Accounting Firm",
+  "Consulting Firm",
+  "Financial Services",
+  "Healthcare Practice",
+  "Real Estate",
+  "Other Professional Services",
+  "Other",
+];
+
+const hearAboutUsOptions = [
+  "Google Search",
+  "Referral",
+  "LinkedIn",
+  "Social Media",
+  "Email / Newsletter",
+  "Event or Conference",
+  "Other",
+];
 
 type Status = "idle" | "submitting" | "success" | "error";
 
@@ -26,15 +50,22 @@ const inputClass =
   "mt-1 block w-full rounded-md border border-white/10 bg-primary px-4 py-3 font-body text-[15px] text-white placeholder-[#6B7280] focus:border-teal focus:outline-none focus:ring-1 focus:ring-teal";
 const labelClass = "block font-body text-[13px] text-[#9CA3AF]";
 const errorClass = "mt-1 font-body text-[12px] text-red-400";
+const selectClass = `${inputClass} appearance-none bg-[length:20px] bg-[right_12px_center] bg-no-repeat pr-10`;
+const selectArrowStyle = {
+  backgroundImage:
+    "url(\"data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%239CA3AF' stroke-width='2'%3E%3Cpath stroke-linecap='round' stroke-linejoin='round' d='M19 9l-7 7-7-7'/%3E%3C/svg%3E\")",
+};
 
 export default function ContactPage() {
   const {
     register,
     handleSubmit,
     reset,
+    watch,
     formState: { errors },
   } = useForm<FormValues>();
   const [status, setStatus] = useState<Status>("idle");
+  const hearAboutUsValue = watch("hearAboutUs");
 
   const onSubmit: SubmitHandler<FormValues> = async (data) => {
     setStatus("submitting");
@@ -155,6 +186,28 @@ export default function ContactPage() {
           </div>
 
           <label className="mt-5 block">
+            <span className={labelClass}>Business Type</span>
+            <select
+              defaultValue=""
+              {...register("businessType", { required: "Required" })}
+              className={selectClass}
+              style={selectArrowStyle}
+            >
+              <option value="" disabled>
+                Select your business type
+              </option>
+              {businessTypeOptions.map((option) => (
+                <option key={option} value={option} className="bg-primary">
+                  {option}
+                </option>
+              ))}
+            </select>
+            {errors.businessType && (
+              <p className={errorClass}>{errors.businessType.message}</p>
+            )}
+          </label>
+
+          <label className="mt-5 block">
             <span className={labelClass}>
               What is your biggest operational challenge right now?
             </span>
@@ -168,11 +221,47 @@ export default function ContactPage() {
             )}
           </label>
 
+          <label className="mt-5 block">
+            <span className={labelClass}>How did you hear about us?</span>
+            <select
+              defaultValue=""
+              {...register("hearAboutUs")}
+              className={selectClass}
+              style={selectArrowStyle}
+            >
+              <option value="">Select an option (optional)</option>
+              {hearAboutUsOptions.map((option) => (
+                <option key={option} value={option} className="bg-primary">
+                  {option}
+                </option>
+              ))}
+            </select>
+          </label>
+
+          {hearAboutUsValue === "Other" && (
+            <label className="mt-5 block">
+              <span className={labelClass}>Please tell us how</span>
+              <input
+                type="text"
+                {...register("hearAboutUsOther", {
+                  validate: (value) =>
+                    hearAboutUsValue !== "Other" ||
+                    (value ?? "").trim().length > 0 ||
+                    "Please specify",
+                })}
+                className={inputClass}
+              />
+              {errors.hearAboutUsOther && (
+                <p className={errorClass}>{errors.hearAboutUsOther.message}</p>
+              )}
+            </label>
+          )}
+
           <div className="mt-8 flex flex-col gap-4">
             <label className="flex items-start gap-3">
               <input
                 type="checkbox"
-                {...register("consentMarketing")}
+                {...register("consentEmail")}
                 className="mt-1 h-4 w-4 flex-shrink-0 cursor-pointer accent-teal"
               />
               <span className="font-body text-[12px] leading-relaxed text-[#9CA3AF]">
@@ -187,7 +276,7 @@ export default function ContactPage() {
             <label className="flex items-start gap-3">
               <input
                 type="checkbox"
-                {...register("consentSmsTransactional")}
+                {...register("consentSMS")}
                 className="mt-1 h-4 w-4 flex-shrink-0 cursor-pointer accent-teal"
               />
               <span className="font-body text-[12px] leading-relaxed text-[#9CA3AF]">
@@ -200,7 +289,7 @@ export default function ContactPage() {
             <label className="flex items-start gap-3">
               <input
                 type="checkbox"
-                {...register("consentSmsPromotional")}
+                {...register("consentPromo")}
                 className="mt-1 h-4 w-4 flex-shrink-0 cursor-pointer accent-teal"
               />
               <span className="font-body text-[12px] leading-relaxed text-[#9CA3AF]">
@@ -212,7 +301,7 @@ export default function ContactPage() {
             <label className="flex items-start gap-3">
               <input
                 type="checkbox"
-                {...register("acceptTerms", {
+                {...register("consentTerms", {
                   required:
                     "You must accept the Terms of Service and Privacy Policy.",
                 })}
@@ -236,8 +325,8 @@ export default function ContactPage() {
                 .
               </span>
             </label>
-            {errors.acceptTerms && (
-              <p className={errorClass}>{errors.acceptTerms.message}</p>
+            {errors.consentTerms && (
+              <p className={errorClass}>{errors.consentTerms.message}</p>
             )}
           </div>
 

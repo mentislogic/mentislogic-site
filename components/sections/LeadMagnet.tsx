@@ -1,27 +1,36 @@
 "use client";
 
-import { useState, type FormEvent } from "react";
+import { useState } from "react";
+import { useForm, type SubmitHandler } from "react-hook-form";
 import { SectionWrapper } from "@/components/ui/SectionWrapper";
 import { AnimatedSection } from "@/components/ui/AnimatedSection";
 import { Button } from "@/components/ui/Button";
 
+type FormValues = {
+  firstName: string;
+  email: string;
+};
+
 type Status = "idle" | "submitting" | "success" | "error";
 
 export function LeadMagnet() {
-  const [firstName, setFirstName] = useState("");
-  const [email, setEmail] = useState("");
+  const { register, handleSubmit, reset } = useForm<FormValues>();
   const [status, setStatus] = useState<Status>("idle");
 
-  const onSubmit = async (e: FormEvent<HTMLFormElement>) => {
-    e.preventDefault();
+  const onSubmit: SubmitHandler<FormValues> = async (data) => {
     setStatus("submitting");
     try {
       const res = await fetch("/api/lead-magnet", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ firstName, email }),
+        body: JSON.stringify(data),
       });
-      setStatus(res.ok ? "success" : "error");
+      if (res.ok) {
+        setStatus("success");
+        reset();
+      } else {
+        setStatus("error");
+      }
     } catch {
       setStatus("error");
     }
@@ -41,7 +50,10 @@ export function LeadMagnet() {
             clarifying in ways a two-hour strategy session doesn&apos;t.
           </p>
 
-          <form onSubmit={onSubmit} className="mt-10 flex flex-col gap-4 text-left">
+          <form
+            onSubmit={handleSubmit(onSubmit)}
+            className="mt-10 flex flex-col gap-4 text-left"
+          >
             <label className="block">
               <span className="font-body text-[13px] text-[#9CA3AF]">
                 First name
@@ -49,8 +61,7 @@ export function LeadMagnet() {
               <input
                 type="text"
                 required
-                value={firstName}
-                onChange={(e) => setFirstName(e.target.value)}
+                {...register("firstName")}
                 className="mt-1 block w-full rounded-md border border-white/10 bg-primary px-4 py-3 font-body text-[15px] text-white placeholder-[#6B7280] focus:border-teal focus:outline-none focus:ring-1 focus:ring-teal"
               />
             </label>
@@ -61,8 +72,7 @@ export function LeadMagnet() {
               <input
                 type="email"
                 required
-                value={email}
-                onChange={(e) => setEmail(e.target.value)}
+                {...register("email")}
                 className="mt-1 block w-full rounded-md border border-white/10 bg-primary px-4 py-3 font-body text-[15px] text-white placeholder-[#6B7280] focus:border-teal focus:outline-none focus:ring-1 focus:ring-teal"
               />
             </label>
@@ -76,7 +86,8 @@ export function LeadMagnet() {
             </Button>
             {status === "success" && (
               <p className="font-body text-[14px] text-teal">
-                Check your inbox.
+                Your assessment is on its way. Check your inbox in the next few
+                minutes.
               </p>
             )}
             {status === "error" && (
