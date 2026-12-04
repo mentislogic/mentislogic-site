@@ -4,7 +4,7 @@ import { Linkedin } from "lucide-react";
 
 const credentials = [
   "Former Director at a Tech Giant",
-  "Certified Coach",
+  "Mindvalley Certified Life Coach",
   "Clio Certified Consultant",
   "Bilingual: English and Spanish",
 ];

@@ -27,7 +27,7 @@ const disciplines = [
     icon: Settings,
     title: 'Operations Strategy',
     body: "Build the infrastructure your growth requires. We assess your current operations, identify what's holding you back, and design scalable systems built for where you're going.",
-    tags: 'Assessment · Systems design · Scalable workflows',
+    tags: 'Assessment · Systems design · Scalable workflows · Virtual staffing',
   },
   {
     icon: Cpu,

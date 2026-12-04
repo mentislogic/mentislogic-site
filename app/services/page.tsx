@@ -28,6 +28,7 @@ const services: Service[] = [
       'Workflow automation strategy',
       'Scalable systems architecture',
       'Intake and client delivery infrastructure',
+      'Virtual staffing: positioning, recruiting, and training',
     ],
   },
   {
