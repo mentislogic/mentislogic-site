@@ -52,7 +52,9 @@ export function Navigation() {
               height={515}
               priority
               unoptimized
-              className="h-[72px] sm:h-24 w-auto"
+              className={`w-auto drop-shadow-[0_2px_14px_rgba(0,0,0,0.65)] transition-all duration-500 ${
+                solid ? "h-20 sm:h-24" : "h-28 sm:h-36"
+              }`}
             />
           </Link>
 
