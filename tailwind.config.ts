@@ -15,8 +15,8 @@ const config: Config = {
         mint: "#C8E6E0",
       },
       fontFamily: {
-        display: ["var(--font-playfair-display)", "serif"],
-        body: ["var(--font-plus-jakarta-sans)", "sans-serif"],
+        heading: ["var(--font-cormorant)", "Cormorant Garamond", "serif"],
+        body: ["var(--font-montserrat)", "Montserrat", "sans-serif"],
       },
     },
   },
