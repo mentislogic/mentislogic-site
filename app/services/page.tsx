@@ -134,6 +134,33 @@ export default function Services() {
         </section>
       ))}
 
+            {/* Any stage, KPI driven, multi-department */}
+      <section className="py-32 px-6 lg:px-12 bg-gray-50">
+        <div className="max-w-7xl mx-auto">
+          <h2 className="text-h2 font-heading mb-4 text-center">Built for how firms actually grow.</h2>
+          <p className="text-body text-gray-600 text-center mb-16 max-w-2xl mx-auto">
+            One operating approach, applied at the stage and scale you are at today.
+          </p>
+          <div className="grid md:grid-cols-3 gap-8 lg:gap-12">
+            {[
+              { title: 'Any Stage', body: 'From a first set of systems to scaling past owner dependence. We meet your firm where it is and build for the next stage.' },
+              { title: 'KPI-Driven', body: 'Every engagement installs measurable KPIs and a reporting cadence, so progress is visible and accountability is clear.' },
+              { title: 'Multi-Department', body: 'Operations, intake, finance, marketing, and people aligned under one plan, so departments pull in the same direction.' },
+            ].map(({ title, body }) => (
+              <div key={title} className="glass-white hover-lift rounded-sm p-10">
+                <h3 className="text-h3 font-heading mb-4">{title}</h3>
+                <p className="text-body text-gray-700">{body}</p>
+              </div>
+            ))}
+          </div>
+          <p className="text-center mt-12">
+            <Link href="/virtual-staffing" className="font-body text-sm uppercase tracking-widest underline underline-offset-8 hover:opacity-60 transition-opacity">
+              Explore Virtual Staffing →
+            </Link>
+          </p>
+        </div>
+      </section>
+
       {/* How engagements begin */}
       <section className="py-32 px-6 lg:px-12 bg-white">
         <div className="max-w-5xl mx-auto">

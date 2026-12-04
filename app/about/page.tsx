@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { Target, Zap, Shield } from 'lucide-react';
 import type { Metadata } from 'next';
 import { Footer } from '@/components/Footer';
+import { FounderSection } from '@/components/FounderSection';
 
 const commitments = [
   {
@@ -79,6 +80,8 @@ export default function About() {
           </div>
         </div>
       </section>
+
+      <FounderSection />
 
       {/* Commitment */}
       <section className="py-32 px-6 lg:px-12 bg-gray-50">

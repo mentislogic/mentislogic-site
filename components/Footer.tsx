@@ -51,6 +51,11 @@ export function FooterContent() {
                 </Link>
               </li>
               <li>
+                <Link href="/virtual-staffing" className="text-body text-white/70 hover:text-white transition-colors">
+                  Virtual Staffing
+                </Link>
+              </li>
+              <li>
                 <Link href="/contact" className="text-body text-white/70 hover:text-white transition-colors">
                   Contact
                 </Link>

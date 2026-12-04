@@ -75,7 +75,7 @@ export default function Home() {
   return (
     <div className="min-h-screen">
       {/* Hero */}
-      <section className="relative h-screen flex items-center justify-center overflow-hidden grain-overlay">
+      <section className="relative min-h-screen flex items-center justify-center overflow-hidden grain-overlay">
         <div className="absolute inset-0 bg-black">
           <BackgroundVideo
             src="/media/hero.mp4"
@@ -89,7 +89,7 @@ export default function Home() {
           <div className="absolute bottom-0 left-0 right-0 h-48 bg-gradient-to-b from-transparent to-white pointer-events-none" />
         </div>
 
-        <div className="relative z-10 w-full px-6 lg:px-12 text-center">
+        <div className="relative z-10 w-full px-6 lg:px-12 pt-32 sm:pt-36 pb-28 text-center">
           <div className="animate-fade-up">
             <h1
               className="font-heading text-white font-light leading-tight mb-10 w-full"
@@ -113,6 +113,12 @@ export default function Home() {
               <Link href="/contact" className="font-body font-medium text-sm tracking-widest uppercase text-white border-2 border-white px-8 py-4 rounded-2xl transition-all duration-300 hover:bg-white hover:text-black inline-block text-center">Book a Discovery Call</Link>
               <Link href="/services" className="font-body font-medium text-sm tracking-widest uppercase text-white border-2 border-white px-8 py-4 rounded-2xl transition-all duration-300 hover:bg-white hover:text-black inline-block text-center">See How We Work</Link>
             </div>
+            <Link
+              href="/about#founder"
+              className="inline-block mt-10 font-body text-sm tracking-widest uppercase text-white/80 underline underline-offset-8 decoration-white/40 hover:text-white hover:decoration-white transition-colors"
+            >
+              Meet the Founder →
+            </Link>
           </div>
         </div>
       </section>

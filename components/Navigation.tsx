@@ -8,13 +8,14 @@ import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { href: "/services", label: "Services" },
+  { href: "/virtual-staffing", label: "Virtual Staffing" },
   { href: "/about", label: "About" },
   { href: "/contact", label: "Contact" },
 ];
 
 // Pages that open on a full-bleed dark hero, so the nav can start transparent.
 // Every other page opens on white, so the nav stays solid dark from the top.
-const HERO_PATHS = ["/", "/services"];
+const HERO_PATHS = ["/", "/services", "/virtual-staffing"];
 
 export function Navigation() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -53,12 +54,12 @@ export function Navigation() {
               priority
               unoptimized
               className={`w-auto drop-shadow-[0_2px_14px_rgba(0,0,0,0.65)] transition-all duration-500 ${
-                solid ? "h-20 sm:h-24" : "h-28 sm:h-36"
+                solid ? "h-20 sm:h-24" : "h-28 sm:h-32"
               }`}
             />
           </Link>
 
-          <div className="hidden lg:flex items-center space-x-8">
+          <div className="hidden xl:flex items-center space-x-8">
             {navLinks.map(({ href, label }) => (
               <Link
                 key={href}
@@ -80,7 +81,7 @@ export function Navigation() {
 
           <button
             onClick={() => setIsMenuOpen(!isMenuOpen)}
-            className="lg:hidden p-2 transition-all duration-300 hover:opacity-60"
+            className="xl:hidden p-2 transition-all duration-300 hover:opacity-60"
             aria-label="Toggle menu"
             aria-expanded={isMenuOpen}
           >
@@ -89,7 +90,7 @@ export function Navigation() {
         </div>
 
         {isMenuOpen && (
-          <div className="lg:hidden mt-4 py-6 border-t border-white/10 animate-fade-in">
+          <div className="xl:hidden mt-4 py-6 border-t border-white/10 animate-fade-in">
             <div className="flex flex-col space-y-5">
               {navLinks.map(({ href, label }) => (
                 <Link
