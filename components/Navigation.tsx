@@ -1,10 +1,10 @@
 "use client";
 
-import Link from "next/link";
 import { useEffect, useState } from "react";
-import { AnimatePresence, motion } from "framer-motion";
-import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/outline";
-import { Button } from "./ui/Button";
+import Image from "next/image";
+import Link from "next/link";
+import { usePathname } from "next/navigation";
+import { Menu, X } from "lucide-react";
 
 const navLinks = [
   { href: "/services", label: "Services" },
@@ -12,114 +12,104 @@ const navLinks = [
   { href: "/contact", label: "Contact" },
 ];
 
+// Pages that open on a full-bleed dark hero, so the nav can start transparent.
+// Every other page opens on white, so the nav stays solid dark from the top.
+const HERO_PATHS = ["/", "/services"];
+
 export function Navigation() {
-  const [scrolled, setScrolled] = useState(false);
-  const [open, setOpen] = useState(false);
+  const [isScrolled, setIsScrolled] = useState(false);
+  const [isMenuOpen, setIsMenuOpen] = useState(false);
+  const pathname = usePathname();
 
   useEffect(() => {
-    const onScroll = () => setScrolled(window.scrollY > 8);
+    const onScroll = () => setIsScrolled(window.scrollY > 50);
     onScroll();
     window.addEventListener("scroll", onScroll, { passive: true });
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
   useEffect(() => {
-    if (!open) return;
-    const onKey = (e: KeyboardEvent) => {
-      if (e.key === "Escape") setOpen(false);
-    };
-    window.addEventListener("keydown", onKey);
-    return () => window.removeEventListener("keydown", onKey);
-  }, [open]);
+    setIsMenuOpen(false);
+  }, [pathname]);
+
+  const solid = isScrolled || isMenuOpen || !HERO_PATHS.includes(pathname);
 
   return (
-    <header
-      className={`sticky top-0 z-50 w-full border-b border-teal/10 transition-colors duration-300 ${
-        scrolled ? "bg-primary/80 backdrop-blur-md" : "bg-primary"
+    <nav
+      className={`fixed top-0 left-0 right-0 z-50 text-white transition-all duration-500 ${
+        solid
+          ? "bg-primary/90 backdrop-blur-xl border-b border-white/10 py-3"
+          : "py-5"
       }`}
     >
-      <nav
-        aria-label="Primary"
-        className="mx-auto flex min-h-[80px] w-full max-w-[1200px] items-center justify-between px-6 py-3"
-      >
-        <Link href="/" aria-label="Mentis Logic home" className="flex items-center">
-          {/* eslint-disable-next-line @next/next/no-img-element */}
-          <img
-            src="/assets/mentislogic-horizontal-white.svg"
-            alt="Mentis Logic"
-            style={{ height: '60px', width: 'auto', minWidth: '240px', filter: 'brightness(0) invert(1)' }}
-          />
-        </Link>
-
-        <ul className="hidden items-center gap-8 md:flex">
-          {navLinks.map((link) => (
-            <li key={link.href}>
-              <Link
-                href={link.href}
-                className="font-body text-[14px] text-white transition-colors duration-200 hover:text-teal"
-              >
-                {link.label}
-              </Link>
-            </li>
-          ))}
-        </ul>
-
-        <div className="hidden md:block">
-          <Link href="/contact">
-            <Button variant="primary">Book a Discovery Call</Button>
+      <div className="max-w-7xl mx-auto px-6 lg:px-12">
+        <div className="flex items-center justify-between">
+          <Link href="/" aria-label="Mentis Logic Consulting, home" className="block">
+            <Image
+              src="/assets/mentislogic-lockup-white.svg"
+              alt="Mentis Logic Consulting"
+              width={930}
+              height={515}
+              priority
+              unoptimized
+              className="h-14 sm:h-[68px] w-auto"
+            />
           </Link>
+
+          <div className="hidden lg:flex items-center space-x-8">
+            {navLinks.map(({ href, label }) => (
+              <Link
+                key={href}
+                href={href}
+                className={`font-body text-sm tracking-wider uppercase transition-all duration-300 hover:opacity-60 ${
+                  pathname === href ? "font-medium opacity-100" : "font-normal opacity-80"
+                }`}
+              >
+                {label}
+              </Link>
+            ))}
+            <Link
+              href="/contact"
+              className="font-body text-sm font-medium tracking-wider uppercase px-6 py-2 border-2 border-white rounded-sm transition-all duration-300 hover:bg-white hover:text-black"
+            >
+              Book a Discovery Call
+            </Link>
+          </div>
+
+          <button
+            onClick={() => setIsMenuOpen(!isMenuOpen)}
+            className="lg:hidden p-2 transition-all duration-300 hover:opacity-60"
+            aria-label="Toggle menu"
+            aria-expanded={isMenuOpen}
+          >
+            {isMenuOpen ? <X size={24} /> : <Menu size={24} />}
+          </button>
         </div>
 
-        <button
-          type="button"
-          aria-label={open ? "Close menu" : "Open menu"}
-          aria-expanded={open}
-          aria-controls="mobile-menu"
-          onClick={() => setOpen((v) => !v)}
-          className="inline-flex h-10 w-10 items-center justify-center rounded-md text-white transition-colors hover:text-teal focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-teal md:hidden"
-        >
-          {open ? (
-            <XMarkIcon className="h-6 w-6" />
-          ) : (
-            <Bars3Icon className="h-6 w-6" />
-          )}
-        </button>
-      </nav>
-
-      <AnimatePresence initial={false}>
-        {open && (
-          <motion.div
-            id="mobile-menu"
-            key="mobile-menu"
-            initial={{ height: 0, opacity: 0 }}
-            animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0 }}
-            transition={{ duration: 0.25, ease: "easeOut" }}
-            className="overflow-hidden border-t border-white/5 bg-primary/95 backdrop-blur-md md:hidden"
-          >
-            <ul className="mx-auto flex w-full max-w-[1200px] flex-col gap-1 px-6 py-4">
-              {navLinks.map((link) => (
-                <li key={link.href}>
-                  <Link
-                    href={link.href}
-                    onClick={() => setOpen(false)}
-                    className="block rounded-md px-2 py-3 font-body text-[14px] text-white transition-colors hover:text-teal"
-                  >
-                    {link.label}
-                  </Link>
-                </li>
-              ))}
-              <li className="pt-2">
-                <Link href="/contact" onClick={() => setOpen(false)} className="block">
-                  <Button variant="primary" className="w-full">
-                    Book a Discovery Call
-                  </Button>
+        {isMenuOpen && (
+          <div className="lg:hidden mt-4 py-6 border-t border-white/10 animate-fade-in">
+            <div className="flex flex-col space-y-5">
+              {navLinks.map(({ href, label }) => (
+                <Link
+                  key={href}
+                  href={href}
+                  className={`font-body text-sm tracking-wider uppercase ${
+                    pathname === href ? "font-medium" : "font-normal opacity-80"
+                  }`}
+                >
+                  {label}
                 </Link>
-              </li>
-            </ul>
-          </motion.div>
+              ))}
+              <Link
+                href="/contact"
+                className="font-body text-sm tracking-wider uppercase font-medium text-gold"
+              >
+                Book a Discovery Call
+              </Link>
+            </div>
+          </div>
         )}
-      </AnimatePresence>
-    </header>
+      </div>
+    </nav>
   );
 }
