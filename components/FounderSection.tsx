@@ -5,7 +5,6 @@ import { Linkedin } from "lucide-react";
 const credentials = [
   "Former Director at a Tech Giant",
   "Mindvalley Certified Life Coach",
-  "Clio Certified Consultant",
   "Bilingual: English and Spanish",
 ];
 
@@ -57,7 +56,7 @@ export function FounderSection() {
               </span>
             </div>
 
-            <ul className="mt-8 flex flex-wrap gap-3">
+            <ul className="mt-8 flex flex-wrap items-center gap-3">
               {credentials.map((c) => (
                 <li
                   key={c}
@@ -66,6 +65,15 @@ export function FounderSection() {
                   {c}
                 </li>
               ))}
+              <li>
+                <Image
+                  src="/media/clio-badge.png"
+                  alt="Clio Certified Consultant badge, Clio Academy"
+                  width={640}
+                  height={640}
+                  className="h-24 w-24 rounded-sm"
+                />
+              </li>
             </ul>
 
             <div className="mt-10 flex flex-col sm:flex-row gap-4">
