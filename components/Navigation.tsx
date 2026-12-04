@@ -38,8 +38,8 @@ export function Navigation() {
     <nav
       className={`fixed top-0 left-0 right-0 z-50 text-white transition-all duration-500 ${
         solid
-          ? "bg-primary/90 backdrop-blur-xl border-b border-white/10 py-3"
-          : "py-5"
+          ? "bg-black/45 backdrop-blur-2xl backdrop-saturate-150 border-b border-white/20 shadow-[0_8px_32px_rgba(0,0,0,0.25)] py-2"
+          : "py-4"
       }`}
     >
       <div className="max-w-7xl mx-auto px-6 lg:px-12">
@@ -52,7 +52,7 @@ export function Navigation() {
               height={515}
               priority
               unoptimized
-              className="h-14 sm:h-[68px] w-auto"
+              className="h-[72px] sm:h-24 w-auto"
             />
           </Link>
 
