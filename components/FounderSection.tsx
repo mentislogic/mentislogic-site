@@ -6,6 +6,7 @@ const credentials = [
   "Former Director at a Tech Giant",
   "Certified Coach",
   "Clio Certified Consultant",
+  "Bilingual: English and Spanish",
 ];
 
 export function FounderSection() {

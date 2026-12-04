@@ -6,10 +6,11 @@ import BackgroundVideo from "./BackgroundVideo";
 export const CTA_VIDEO = "/media/cta.mp4";
 
 const services = [
-  "Operations Strategy",
-  "AI Implementation",
-  "Fractional C-Suite",
-  "Executive Development",
+  { label: "Operations Strategy", href: "/services" },
+  { label: "AI Implementation", href: "/services" },
+  { label: "Fractional C-Suite", href: "/services" },
+  { label: "Executive Development", href: "/services" },
+  { label: "Virtual Staffing", href: "/virtual-staffing" },
 ];
 
 export function FooterContent() {
@@ -32,9 +33,9 @@ export function FooterContent() {
           <div>
             <h4 className="font-body font-medium text-sm uppercase tracking-wider mb-4">Services</h4>
             <ul className="space-y-3">
-              {services.map((label) => (
+              {services.map(({ label, href }) => (
                 <li key={label}>
-                  <Link href="/services" className="text-body text-white/70 hover:text-white transition-colors">
+                  <Link href={href} className="text-body text-white/70 hover:text-white transition-colors">
                     {label}
                   </Link>
                 </li>
@@ -48,11 +49,6 @@ export function FooterContent() {
               <li>
                 <Link href="/about" className="text-body text-white/70 hover:text-white transition-colors">
                   About
-                </Link>
-              </li>
-              <li>
-                <Link href="/virtual-staffing" className="text-body text-white/70 hover:text-white transition-colors">
-                  Virtual Staffing
                 </Link>
               </li>
               <li>
