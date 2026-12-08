@@ -10,7 +10,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "We are Mentis Logic Consulting (\"Company,\" \"we,\" \"us,\" \"our\"), a company registered in Wyoming, United States at 1309 Coffeen Ave, STE 1200, Sheridan, WY 82801."
+  "We are Mentis Logic Consulting, LLC (\"Company,\" \"we,\" \"us,\" \"our\"), a company registered in Wyoming, United States at 1309 Coffeen Ave, STE 1200, Sheridan, WY 82801."
  ],
  [
   "p",
@@ -18,7 +18,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Mentis Logic Consulting provides fractional C-suite leadership, operations strategy, AI implementation, and executive development services to professional services firms and growth-stage businesses across the United States. Clients engage Mentis Logic Consulting for strategic planning, operational infrastructure design, technology integration, and leadership coaching delivered through defined-scope engagements with clear timelines and measurable deliverables."
+  "Mentis Logic Consulting, LLC provides fractional C-suite leadership, operations strategy, AI implementation, and executive development services to professional services firms and growth-stage businesses across the United States. Clients engage Mentis Logic Consulting, LLC for strategic planning, operational infrastructure design, technology integration, and leadership coaching delivered through defined-scope engagements with clear timelines and measurable deliverables."
  ],
  [
   "p",
@@ -26,7 +26,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "These Legal Terms constitute a legally binding agreement made between you, whether personally or on behalf of an entity (\"you\"), and Mentis Logic Consulting, concerning your access to and use of the Services. You agree that by accessing the Services, you have read, understood, and agreed to be bound by all of these Legal Terms. IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL TERMS, THEN YOU ARE EXPRESSLY PROHIBITED FROM USING THE SERVICES AND YOU MUST DISCONTINUE USE IMMEDIATELY."
+  "These Legal Terms constitute a legally binding agreement made between you, whether personally or on behalf of an entity (\"you\"), and Mentis Logic Consulting, LLC, concerning your access to and use of the Services. You agree that by accessing the Services, you have read, understood, and agreed to be bound by all of these Legal Terms. IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL TERMS, THEN YOU ARE EXPRESSLY PROHIBITED FROM USING THE SERVICES AND YOU MUST DISCONTINUE USE IMMEDIATELY."
  ],
  [
   "p",
@@ -494,7 +494,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "By opting into any Mentis Logic Consulting text messaging program, you expressly consent to receive text messages (SMS) to your mobile number. Mentis Logic Consulting text messages may include: marketing communications, responses to inquiries, appointment reminders and special offers."
+  "By opting into any Mentis Logic Consulting, LLC text messaging program, you expressly consent to receive text messages (SMS) to your mobile number. Mentis Logic Consulting, LLC text messages may include: marketing communications, responses to inquiries, appointment reminders and special offers."
  ],
  [
   "h3",
@@ -570,7 +570,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Mentis Logic Consulting"
+  "Mentis Logic Consulting, LLC"
  ],
  [
   "p",

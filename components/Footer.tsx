@@ -87,7 +87,7 @@ export function FooterContent() {
         <div className="pt-8 border-t border-white/10">
           <div className="flex flex-col md:flex-row justify-between items-center gap-4">
             <p className="text-small text-white/50">
-              © {new Date().getFullYear()} Mentis Logic Consulting. All rights reserved.
+              © {new Date().getFullYear()} Mentis Logic Consulting, LLC. All rights reserved.
             </p>
             <div className="flex flex-wrap justify-center gap-x-6 gap-y-2">
               <Link href="/privacy-policy" className="text-small text-white/50 hover:text-white transition-colors">
