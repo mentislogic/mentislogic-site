@@ -1,7 +1,7 @@
 // Generated from "Mentis Logic: Legal Policies (SMS update, Dec 3 2026)". Edit the source doc, not this file.
 import type { LegalBlock } from "./types";
 
-export const updated = "Last updated December 3, 2026";
+export const updated = "Last updated December 8, 2026";
 
 export const blocks: LegalBlock[] = [
  [
@@ -10,7 +10,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "We are Mentis Logic Consulting (\"Company,\" \"we,\" \"us,\" \"our\"), a company registered in Wyoming, United States at 1309 Coffeen Ave, STE 1200, Sheridan, WY 82801."
+  "We are Mentis Logic Consulting, LLC (\"Company,\" \"we,\" \"us,\" \"our\"), a company registered in Wyoming, United States at 1309 Coffeen Ave, STE 1200, Sheridan, WY 82801."
  ],
  [
   "p",
@@ -18,7 +18,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Mentis Logic Consulting provides fractional C-suite leadership, operations strategy, AI implementation, and executive development services to professional services firms and growth-stage businesses across the United States. Clients engage Mentis Logic Consulting for strategic planning, operational infrastructure design, technology integration, and leadership coaching delivered through defined-scope engagements with clear timelines and measurable deliverables."
+  "Mentis Logic Consulting, LLC provides fractional C-suite leadership, operations strategy, AI implementation, and executive development services to professional services firms and growth-stage businesses across the United States. Clients engage Mentis Logic Consulting, LLC for strategic planning, operational infrastructure design, technology integration, and leadership coaching delivered through defined-scope engagements with clear timelines and measurable deliverables."
  ],
  [
   "p",
@@ -26,7 +26,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "These Legal Terms constitute a legally binding agreement made between you, whether personally or on behalf of an entity (\"you\"), and Mentis Logic Consulting, concerning your access to and use of the Services. You agree that by accessing the Services, you have read, understood, and agreed to be bound by all of these Legal Terms. IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL TERMS, THEN YOU ARE EXPRESSLY PROHIBITED FROM USING THE SERVICES AND YOU MUST DISCONTINUE USE IMMEDIATELY."
+  "These Legal Terms constitute a legally binding agreement made between you, whether personally or on behalf of an entity (\"you\"), and Mentis Logic Consulting, LLC, concerning your access to and use of the Services. You agree that by accessing the Services, you have read, understood, and agreed to be bound by all of these Legal Terms. IF YOU DO NOT AGREE WITH ALL OF THESE LEGAL TERMS, THEN YOU ARE EXPRESSLY PROHIBITED FROM USING THE SERVICES AND YOU MUST DISCONTINUE USE IMMEDIATELY."
  ],
  [
   "p",
@@ -482,7 +482,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Visiting the Services, sending us emails, and completing online forms constitute electronic communications. You consent to receive electronic communications, and you agree that all agreements, notices, disclosures, and other communications we provide to you electronically, via email and on the Services, satisfy any legal requirement that such communication be in writing. YOU HEREBY AGREE TO THE USE OF ELECTRONIC SIGNATURES, CONTRACTS, ORDERS, AND OTHER RECORDS, AND TO ELECTRONIC DELIVERY OF NOTICES, POLICIES, AND RECORDS OF TRANSACTIONS INITIATED OR COMPLETED BY US OR VIA THE SERVICES. You hereby waive any rights or requirements under any statutes, regulations, rules, ordinances, or other laws in any jurisdiction which require an original signature or delivery or retention of non-electronic records, or to payments or the granting of credits by any means other than electronic means."
+  "Visiting the Services, sending us emails, and completing online forms constitute electronic communications. You consent to receive electronic communications, and you agree that all agreements, notices, disclosures, and other communications we provide to you electronically, via email and on the Services, satisfy any legal requirement that such communication be in writing. YOU HEREBY AGREE TO THE USE OF ELECTRONIC SIGNATURES, CONTRACTS, ORDERS, AND OTHER RECORDS, AND TO ELECTRONIC DELIVERY OF NOTICES, POLICIES, AND RECORDS OF TRANSACTIONS INITIATED OR COMPLETED BY US OR VIA THE SERVICES. You hereby waive any rights or requirements under any statutes, regulations, rules, ordinances, or other laws in any jurisdiction which require an original signature or delivery or retention of non-electronic records, or to payments or the granting of credits by any means other than electronic means. This does not include SMS text messages. Text messages are only sent to people who separately check an SMS consent box on our website."
  ],
  [
   "h2",
@@ -494,7 +494,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "By opting into any Mentis Logic Consulting text messaging program, you expressly consent to receive text messages (SMS) to your mobile number. Mentis Logic Consulting text messages may include: marketing communications, responses to inquiries, appointment reminders and special offers."
+  "By opting into any Mentis Logic Consulting, LLC text messaging program, you expressly consent to receive text messages (SMS) to your mobile number. Mentis Logic Consulting, LLC text messages may include: marketing communications, responses to inquiries, appointment reminders and special offers."
  ],
  [
   "h3",
@@ -518,7 +518,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "If at any time you wish to stop receiving SMS messages from us, simply reply to the text with \"STOP.\" You may receive an SMS message confirming your opt out. After this, you will no longer receive SMS messages from us. If you want to join again, please sign up as you did the first time and we will start sending SMS messages to you again."
+  "If at any time you wish to stop receiving SMS messages from us, simply reply to the text with \"STOP.\" After you send STOP, we will send a message to confirm you have been unsubscribed and you will receive no further messages. After this, you will no longer receive SMS messages from us. If you want to join again, please sign up as you did the first time and we will start sending SMS messages to you again."
  ],
  [
   "h3",
@@ -534,7 +534,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Text messaging originator opt-in data and consent will not be shared with any third parties, excluding aggregators and providers of the Text Message services. We do not sell, rent, or share your mobile number or SMS consent with third parties or affiliates for their marketing purposes."
+  "Text messaging originator opt-in data and consent will not be shared with any third parties, excluding aggregators and providers of the Text Message services. No mobile information will be shared with third parties or affiliates for marketing or promotional purposes."
  ],
  [
   "h3",
@@ -570,7 +570,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Mentis Logic Consulting"
+  "Mentis Logic Consulting, LLC"
  ],
  [
   "p",

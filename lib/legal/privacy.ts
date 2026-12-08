@@ -1,12 +1,12 @@
 // Generated from "Mentis Logic: Legal Policies (SMS update, Dec 3 2026)". Edit the source doc, not this file.
 import type { LegalBlock } from "./types";
 
-export const updated = "Last updated December 3, 2026";
+export const updated = "Last updated December 8, 2026";
 
 export const blocks: LegalBlock[] = [
  [
   "p",
-  "This Privacy Notice for Mentis Logic Consulting (\"we,\" \"us,\" or \"our\"), describes how and why we might access, collect, store, use, and/or share (\"process\") your personal information when you use our services (\"Services\"), including when you:"
+  "This Privacy Notice for Mentis Logic Consulting, LLC (\"we,\" \"us,\" or \"our\"), describes how and why we might access, collect, store, use, and/or share (\"process\") your personal information when you use our services (\"Services\"), including when you:"
  ],
  [
   "li",
@@ -14,7 +14,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "li",
-  "Use Mentis Logic Consulting. Mentis Logic Consulting provides fractional C-suite leadership, operations strategy, AI implementation, and executive development services to professional services firms and growth-stage businesses across the United States. Clients engage Mentis Logic Consulting for strategic planning, operational infrastructure design, technology integration, and leadership coaching delivered through defined-scope engagements with clear timelines and measurable deliverables."
+  "Use Mentis Logic Consulting, LLC. Mentis Logic Consulting, LLC provides fractional C-suite leadership, operations strategy, AI implementation, and executive development services to professional services firms and growth-stage businesses across the United States. Clients engage Mentis Logic Consulting, LLC for strategic planning, operational infrastructure design, technology integration, and leadership coaching delivered through defined-scope engagements with clear timelines and measurable deliverables."
  ],
  [
   "li",
@@ -313,6 +313,10 @@ export const blocks: LegalBlock[] = [
   "Business Transfers. We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company."
  ],
  [
+  "p",
+  "All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties, excluding aggregators and providers of the Text Message services."
+ ],
+ [
   "h2",
   "5. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?"
  ],
@@ -414,7 +418,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Information sharing to subcontractors in support services, such as customer service, is permitted. All other use case categories exclude text messaging originator opt-in data and consent; this information will not be shared with third parties."
+  "No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Information sharing to subcontractors in support services, such as customer service, is permitted. All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties, excluding aggregators and providers of the Text Message services."
  ],
  [
   "p",
@@ -706,7 +710,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Mentis Logic Consulting"
+  "Mentis Logic Consulting, LLC"
  ],
  [
   "p",
@@ -738,7 +742,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Program description. When you opt in to Mentis Logic Consulting text messages (for example, by checking the SMS consent box on a form on our website), you agree to receive SMS text messages from Mentis Logic Consulting at the mobile number you provide. These messages may include responses to your inquiries, appointment and meeting reminders, service and account updates, and, where you have agreed to them, marketing communications and special offers."
+  "Program description. When you opt in to Mentis Logic Consulting, LLC text messages by checking the SMS consent box on our website contact form, you agree to receive SMS text messages from Mentis Logic Consulting, LLC at the mobile number you provide. These messages may include responses to your inquiries, appointment and meeting reminders, service and account updates, and, where you have agreed to them, marketing communications and special offers."
  ],
  [
   "p",
@@ -758,7 +762,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Opting out. You can stop receiving text messages at any time by replying STOP to any message. You may receive one final message confirming your opt-out. To rejoin, opt in again the same way you did the first time."
+  "Opting out. You can stop receiving text messages at any time by replying STOP to any message. After you send STOP, we will send a message to confirm you have been unsubscribed and you will receive no further messages. To rejoin, opt in again the same way you did the first time."
  ],
  [
   "p",

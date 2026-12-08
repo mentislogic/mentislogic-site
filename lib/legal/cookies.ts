@@ -1,12 +1,12 @@
 // Generated from "Mentis Logic: Legal Policies (SMS update, Dec 3 2026)". Edit the source doc, not this file.
 import type { LegalBlock } from "./types";
 
-export const updated = "Last updated December 3, 2026";
+export const updated = "Last updated December 8, 2026";
 
 export const blocks: LegalBlock[] = [
  [
   "p",
-  "This Cookie Policy explains how Mentis Logic Consulting (\"Company,\" \"we,\" \"us,\" and \"our\") uses cookies and similar technologies to recognize you when you visit our website at https://www.mentislogic.com (\"Website\"). It explains what these technologies are and why we use them, as well as your rights to control our use of them."
+  "This Cookie Policy explains how Mentis Logic Consulting, LLC (\"Company,\" \"we,\" \"us,\" and \"our\") uses cookies and similar technologies to recognize you when you visit our website at https://www.mentislogic.com (\"Website\"). It explains what these technologies are and why we use them, as well as your rights to control our use of them."
  ],
  [
   "p",
@@ -22,7 +22,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Cookies set by the website owner (in this case, Mentis Logic Consulting) are called \"first-party cookies.\" Cookies set by parties other than the website owner are called \"third-party cookies.\" Third-party cookies enable third-party features or functionality to be provided on or through the website (e.g., advertising, interactive content, and analytics). The parties that set these third-party cookies can recognize your computer both when it visits the website in question and also when it visits certain other websites."
+  "Cookies set by the website owner (in this case, Mentis Logic Consulting, LLC) are called \"first-party cookies.\" Cookies set by parties other than the website owner are called \"third-party cookies.\" Third-party cookies enable third-party features or functionality to be provided on or through the website (e.g., advertising, interactive content, and analytics). The parties that set these third-party cookies can recognize your computer both when it visits the website in question and also when it visits certain other websites."
  ],
  [
   "h2",
@@ -182,7 +182,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Mentis Logic Consulting"
+  "Mentis Logic Consulting, LLC"
  ],
  [
   "p",
