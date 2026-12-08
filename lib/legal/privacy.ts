@@ -1,7 +1,7 @@
 // Generated from "Mentis Logic: Legal Policies (SMS update, Dec 3 2026)". Edit the source doc, not this file.
 import type { LegalBlock } from "./types";
 
-export const updated = "Last updated December 3, 2026";
+export const updated = "Last updated December 8, 2026";
 
 export const blocks: LegalBlock[] = [
  [
@@ -313,6 +313,10 @@ export const blocks: LegalBlock[] = [
   "Business Transfers. We may share or transfer your information in connection with, or during negotiations of, any merger, sale of company assets, financing, or acquisition of all or a portion of our business to another company."
  ],
  [
+  "p",
+  "All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties, excluding aggregators and providers of the Text Message services."
+ ],
+ [
   "h2",
   "5. DO WE USE COOKIES AND OTHER TRACKING TECHNOLOGIES?"
  ],
@@ -414,7 +418,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Information sharing to subcontractors in support services, such as customer service, is permitted. All other use case categories exclude text messaging originator opt-in data and consent; this information will not be shared with third parties."
+  "No mobile information will be shared with third parties or affiliates for marketing or promotional purposes. Information sharing to subcontractors in support services, such as customer service, is permitted. All the above categories exclude text messaging originator opt-in data and consent; this information will not be shared with any third parties, excluding aggregators and providers of the Text Message services."
  ],
  [
   "p",
@@ -738,7 +742,7 @@ export const blocks: LegalBlock[] = [
  ],
  [
   "p",
-  "Program description. When you opt in to Mentis Logic Consulting text messages (for example, by checking the SMS consent box on a form on our website), you agree to receive SMS text messages from Mentis Logic Consulting at the mobile number you provide. These messages may include responses to your inquiries, appointment and meeting reminders, service and account updates, and, where you have agreed to them, marketing communications and special offers."
+  "Program description. When you opt in to Mentis Logic Consulting text messages by checking the SMS consent box on our website contact form, you agree to receive SMS text messages from Mentis Logic Consulting at the mobile number you provide. These messages may include responses to your inquiries, appointment and meeting reminders, service and account updates, and, where you have agreed to them, marketing communications and special offers."
  ],
  [
   "p",
